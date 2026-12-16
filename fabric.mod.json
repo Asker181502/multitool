@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "multitool",
+  "version": "1.0.0",
+  "name": "Multitool",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.multitool.MultitoolMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
